@@ -5,7 +5,3 @@ Below you can find a list of available guides. Needed files can be downloaded fr
 
 * [Scania S 2016]()
 * [DAF XF 105]()
-
-***
-
-Copyright ©2021 Pries Logistics.
