@@ -3,5 +3,5 @@ Below you can find a list of available guides. Needed files can be downloaded fr
 
 ***
 
-* [Scania S 2016]()
+* [Scania S 2016](https://github.com/Pries-Logistics/guides/wiki/Scania-S-2016)
 * [DAF XF 105]()
