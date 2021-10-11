@@ -3,6 +3,7 @@
 1. Run ETS2, make sure your current truck is **Scania S 2016**, and make a quick save (via Scroll Lock key).
 
 2. Navigate to your ETS2 data folder (typically in Documents\Euro Truck Simulator 2) and copy contents of the archive in it.
+
 ![ModsArchive](https://camo.githubusercontent.com/4186d9f22745c83dd269bb55dbb0de825273cfa0d52d07a2f4e8d233931b04e3/68747470733a2f2f692e696d6775722e636f6d2f46494d535956672e706e67)
 
 3. Navigate to profiles, choose the folder that was edited most recently and open it, then go to save\quicksave and decrypt **game.sii** using the **SII_Decypt.exe** which can be downloaded from [here](https://hub.prieslogistics.eu/Driver/Downloads).
@@ -11,9 +12,11 @@
 4. Open the **game.sii** file using a plain text editor (for example notepad, notepad++, VS Code).
 
 5. Use the Find tool (Ctrl+F) to find *my_truck* and copy its name.
+
 ![](https://imgur.com/FIpNeDW.png)
 
 6. Paste the truck's name in the Find tool and search for the truck configuration (the truck's name might be appearing multiple times in the document, choose the one that looks similar to the image below).
+
 ![](https://imgur.com/zD7BGUc.png)
 
 7. Scroll down to line *accessories: <number>* and increase the number by **2**.
@@ -50,6 +53,7 @@ vehicle_addon_accessory: _nameless.XXX.ad3f.21b2 {
 ```
 9. Replace *XXX* with numbers/letters from the *vehicleaccessory*'s name.
 For example:
+
 ![](https://imgur.com/SrczXls.png)
 
 10. Find the accessory, which *datapath* contains *.../scania.s_2016/accessory/steering_w/...*, copy it's name and then delete the accessory.
@@ -60,6 +64,7 @@ For example:
 
 10. Add two new entries called *accessories[XX]:* to the **end of the list** (replace the XX with a number one higher than on the previous line) and copy & paste the name of the **second and third** accessories added in previous steps (the order does not matter).
 The accessories list should now look similar to this:
+
 ![](https://imgur.com/gz0nU1U.png)
 
 11. Scroll all the way down to the end of the file, where you can find *bus_job_log*. Increase *entries: <number>* by **3** and paste these lines right below it:
@@ -70,6 +75,7 @@ The accessories list should now look similar to this:
  ```
 
 12. Replace the X with the next numbers in the list:
+
 ![](https://i.imgur.com/XppPx37.png)
 
 13. Paste the following code below the last closing bracket - }, shown above. 
