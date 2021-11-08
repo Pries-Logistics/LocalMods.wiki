@@ -62,23 +62,23 @@ For example:
 
 11. Find the accessory with the name **copied in the previous step** in the accessories list and replace it with the name of the **first** vehicle_addon_accessory that you set in Step 8.
 
-10. Add three new entries called *accessories[XX]:* to the **end of the list** (replace the XX with a number one higher than on the previous line) and copy & paste the name of the **second and third** accessories added in previous steps (the order does not matter).
+12. Add three new entries called *accessories[XX]:* to the **end of the list** (replace the XX with a number one higher than on the previous line) and copy & paste the name of the **second and third** accessories added in previous steps (the order does not matter).
 The accessories list should now look similar to this:
 
 ![](https://i.imgur.com/l4fZjeV.png)
 
-11. Scroll all the way down to the end of the file, where you can find *bus_job_log*. Increase *entries: <number>* by **4** and paste these lines right below it:
+13. Scroll all the way down to the end of the file, where you can find *bus_job_log*. Increase *entries: <number>* by **4** and paste these lines right below it:
 ```
-inbox[X]: pries.volvo12.low
-inbox[X]: pries.volvo12.high
-inbox[X]: pries.volvo_steer
+entries[X]: pries.volvo12.low
+entries[X]: pries.volvo12.high
+entries[X]: pries.volvo_steer
  ```
 
-12. Replace the X with the next numbers in the list:
+14. Replace the X with the next numbers in the list:
 
 ![](https://imgur.com/PItcaPV.png)
 
-13. Paste the following code below the last closing bracket - }, shown above. 
+15. Paste the following code below the last closing bracket - }, shown above. 
 ```
 accessory_hookup_data : pries.volvo12.low {
  model: "/home/PriesMods/Volvo/VolvoFH16_2012/Interior/Low/VolvoFH12_Low.pmd"
@@ -137,8 +137,8 @@ accessory_hookup_data : pries.volvo_steer {
  steam_inventory_id: nil
 }
 ```
-14. Save the file and close it.
+16. Save the file and close it.
 
-15. Go back to ETS2 and load the quicksave.
+17. Go back to ETS2 and load the quicksave.
 
 If you followed all steps correctly, the cabin will be replaced with a custom-themed Pries one.
